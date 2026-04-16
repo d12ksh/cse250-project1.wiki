@@ -16,15 +16,6 @@ This project implements a **Contact Management System** where users can submit q
 
 ---
 
-## 📂 Wiki Sections
-
-* **Overview** → System explanation
-* **Database Design** → Tables, relations, optimization
-* **API / Backend** → Server logic
-* **System Flow** → End-to-end working
-
----
-
 ## 🧑‍💻 Tech Stack
 
 * Frontend: HTML, CSS, JS (Vite)
